@@ -1,0 +1,14 @@
+
+# Compiled Java files
+*.class
+
+# Compiled output directory
+bin/
+
+# VS Code personal workspace files
+.vscode/*
+!.vscode/settings.json
+
+# Operating system files
+.DS_Store
+Thumbs.db

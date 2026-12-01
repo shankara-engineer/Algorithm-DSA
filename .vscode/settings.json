@@ -1,0 +1,17 @@
+
+
+{
+    "code-runner.runInTerminal": true,
+    "code-runner.saveFileBeforeRun": true,
+
+    "code-runner.executorMap": {
+        "java": "javac -d \"$workspaceRoot\\bin\" \"$fullFileName\"; if ($LASTEXITCODE -eq 0) { java -cp \"$workspaceRoot\\bin\" \"$fileNameWithoutExt\" }"
+    },
+
+    "java.project.sourcePaths": [
+        "src"
+    ],
+
+    "java.project.outputPath": "bin"
+}
+

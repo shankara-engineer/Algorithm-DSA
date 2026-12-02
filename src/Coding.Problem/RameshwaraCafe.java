@@ -1,9 +1,7 @@
 import java.util.ArrayDeque;
-import java.util.Queue;
-
 public class RameshwaraCafe {
     public static void main(String[] args) {
-        System.out.println("Hello Java");
+      
 
         int[] time ={600,600,601,601,601,615,616,616,617,617};  // null ,{ }
         int seatRequird = findMimimumSeatRequired(time);

@@ -25,6 +25,7 @@ public class MoveZeroToEnd {
         }
         while (i<numbers.length) {
             numbers[i]=0;
+            i++;
         }
     }
 }

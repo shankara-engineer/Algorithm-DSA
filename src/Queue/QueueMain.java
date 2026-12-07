@@ -18,14 +18,17 @@ public class QueueMain {
         queueLi.enqueue(20);
         queueLi.enqueue(30);
         queueLi.enqueue(40);
+         queueLi.display();
         System.out.println("Queue is Empty: "+queueLi.isEmpty());
         System.out.println("Queue size: "+queueLi.size());
-        queueLi.display();
-        queueLi.dequeue();
-        queueLi.dequeue();
-        queueLi.dequeue();
-        queueLi.dequeue();
-        queueLi.dequeue();
+        System.out.println("Peek: "+ queueLi.peek());
+        System.out.println("dequeue: "+queueLi.dequeue());
+        System.out.println("dequeue: "+queueLi.dequeue());
+         queueLi.display();
+        System.out.println("dequeue: "+queueLi.dequeue());
+        System.out.println("dequeue: "+queueLi.dequeue());
+        System.out.println("dequeue: "+queueLi.dequeue());
+       
         System.out.println("Queue is Empty: "+queueLi.isEmpty());
         System.out.println("Queue size: "+queueLi.size());
         queueLi.display();

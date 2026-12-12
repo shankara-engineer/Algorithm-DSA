@@ -1,4 +1,7 @@
+package CodingProblem;
+
 import java.util.ArrayDeque;
+
 public class RameshwaraCafe {
     public static void main(String[] args) {
       

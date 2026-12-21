@@ -117,4 +117,22 @@ public class LeetCodeSolution {
     }
 }
 
+/*287. Find the Duplicate Number
+ */
+
+    public int findDuplicate(int[] nums) {
+        int n=nums.length;
+        int[] ans = new int[n+1];
+        for(int i=0; i<n; i++){
+            if(ans[nums[i]] >0){
+                return nums[i];
+            }
+            else{
+                ans[nums[i]]=1;
+            }
+        }
+        return 0;
+    }
+
+
 }

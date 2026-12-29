@@ -2,6 +2,7 @@ package CodingProblem;
 
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.HashMap;
 import java.util.List;
 
 public class LeetCodeSolution {
@@ -132,6 +133,39 @@ public class LeetCodeSolution {
             }
         }
         return 0;
+    }
+  /*
+  525. Contiguous Array
+Given a binary array nums, return the maximum length of a contiguous subarray with an equal number of 0 and 1.
+
+Example 1:
+
+Input: nums = [0,1]
+Output: 2
+Explanation: [0, 1] is the longest contiguous subarray with an equal number of 0 and 1. */
+
+    
+     public int findMaxLength(int[] nums) {
+        for(int i=0; i<nums.length; i++){
+            if(nums[i]==0){
+                nums[i]=-1;
+            }
+        }
+        HashMap<Integer,Integer> map = new HashMap();
+        int maxlength = 0;
+        int prefixSum = 0;
+        map.put(0,-1);
+        for(int i =0; i<nums.length; i++){
+            prefixSum+=nums[i];
+            if(map.containsKey(prefixSum)){
+                maxlength = Math.max(maxlength, i-(map.get(prefixSum)));
+            }
+            else{
+                map.put(prefixSum,i);
+                
+            }
+        }
+        return maxlength;
     }
 
 

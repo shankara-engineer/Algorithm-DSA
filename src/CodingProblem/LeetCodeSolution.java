@@ -168,5 +168,25 @@ Explanation: [0, 1] is the longest contiguous subarray with an equal number of 0
         return maxlength;
     }
 
+    /*
+    
+    LeetCode 
+
+198. House Robber
+    
+    */
+       public int rob(int[] nums) {
+        if(nums.length==1){
+            return nums[0];
+        }
+        int house1 = nums[0];
+        int house2 = Math.max(nums[0], nums[1]);
+        for(int i = 2; i<nums.length; i++){
+            int profit = Math.max(house2 , nums[i]+house1);
+            house1 = house2;
+            house2 = profit;
+        }
+        return house2;
+    }
 
 }
